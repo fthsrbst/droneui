@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=DroneUI
+Comment=PX4 Drone Control Panel
+Exec=/home/fatih/Desktop/droneui/run_clean.sh
+Icon=/home/fatih/Desktop/droneui/icons/droneui.png
+Terminal=false
+Categories=Development;Utility;
+Keywords=drone;px4;mavlink;ros2;
+StartupWMClass=droneui

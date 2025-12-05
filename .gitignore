@@ -1,0 +1,27 @@
+# Build directory
+build/
+
+# IDE files
+.vscode/
+*.user
+*.autosave
+
+# Qt generated files
+*_autogen/
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# Compiled files
+*.o
+*.obj
+*.exe
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Executable
+droneui
